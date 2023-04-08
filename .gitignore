@@ -36,8 +36,8 @@ nbproject
 .CVS
 .idea
 .tmp
-.env
 node_modules
 coverage
 
 # Generated files
+config.bat
